@@ -1,0 +1,10 @@
+.env
+lab04/
+.venv/
+__pycache__/
+*.pyc
+.adk/
+contexto.md
+.env.bak
+trello_task_agent_backup/
+arquivos da aula/
